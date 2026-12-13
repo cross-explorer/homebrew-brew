@@ -1,15 +1,15 @@
 class CrossExplorer < Formula
   desc "File manager for local and connected devices"
   homepage "https://www.crossexplorer.com/"
-  version "1.4.6"
+  version "1.4.7"
 
   on_arm do
-    url "https://downloads.crossexplorer.com/1.4.6/Cross-Explorer-1.4.6-linux-arm64.tar.gz"
-    sha256 "ce633b2e6b437b5b33692ebb945d752d20374f5595d2558ce4ec5193b81817a2"
+    url "https://downloads.crossexplorer.com/1.4.7/Cross-Explorer-1.4.7-linux-arm64.tar.gz"
+    sha256 "ba592c2447760565a29a1d50a8ba1ac59d09457e8f4ebdeb8308f903de4169bb"
   end
   on_intel do
-    url "https://downloads.crossexplorer.com/1.4.6/Cross-Explorer-1.4.6-linux-x64.tar.gz"
-    sha256 "5cdf483d86405b55905edf2f956e08fda605ef8eb82c82bfd433d86f343d6fd4"
+    url "https://downloads.crossexplorer.com/1.4.7/Cross-Explorer-1.4.7-linux-x64.tar.gz"
+    sha256 "a1cc834a11560778a1ef289609357b94c8e9d7de72bd8b3e9158fd3e8ae81961"
   end
 
   depends_on :linux
