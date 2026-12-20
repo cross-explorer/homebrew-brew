@@ -4,8 +4,8 @@ cask "cross-explorer" do
   homepage "https://www.crossexplorer.com/"
 
   on_macos do
-    version "1.4.18"
-    sha256 "9a4496c7e64a6b7881a7d86ef6b1f3a5cc284ff839f892c08cb728b69363475c"
+    version "1.4.19"
+    sha256 "2e088cfab26cb415191095f8840b40eab1daa530c22f6281f19ebac6a2e857c9"
     url "https://downloads.crossexplorer.com/#{version}/CrossExplorer-#{version}-macos-universal.zip"
 
     depends_on macos: :sonoma
@@ -18,8 +18,8 @@ cask "cross-explorer" do
 
   on_linux do
     arch arm: "arm64", intel: "x64"
-    version "1.4.18"
-    sha256 arm64_linux: "a1817648b5b2318e4ba803a9b22a2fd79160712c261012983865597302c94a7a", x86_64_linux: "6e17f12f457638f83f5d0ac6492e215ab631e982f0886f9313742d2feb24d463"
+    version "1.4.19"
+    sha256 arm64_linux: "6ac1ff31ab6a837d380b14fc87f6ae5b654e7182151036afe5009090d4ed27d9", x86_64_linux: "58e2765bcf440e2888709f8ca3b8d59cae6487293b0757d542a37cc2a1a0f327"
     url "https://downloads.crossexplorer.com/#{version}/Cross-Explorer-#{version}-linux-#{arch}.AppImage"
 
     app_image "Cross-Explorer-#{version}-linux-#{arch}.AppImage", target: "Cross-Explorer.AppImage"
